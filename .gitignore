@@ -1,0 +1,26 @@
+# Hasil kompilasi Java
+out/
+target/
+build/
+*.class
+
+# Cache dan file sementara Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Log
+*.log
+
+# Metadata IDE (tidak diperlukan untuk menjalankan project)
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# File sistem operasi
+.DS_Store
+Thumbs.db
+Desktop.ini
