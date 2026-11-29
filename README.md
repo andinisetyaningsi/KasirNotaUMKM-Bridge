@@ -4,6 +4,8 @@ Repositori ini berisi prototype **Sistem Kasir dan Nota UMKM** untuk tugas mata 
 
 > **Catatan:** Seluruh keluaran pada prototype masih berupa simulasi melalui konsol. Program belum terhubung dengan printer thermal, pembuat berkas PDF, layanan WhatsApp, layanan Email, maupun basis data sungguhan.
 
+Link Video Demo (Google Drive): https://drive.google.com/file/d/1rIN4E6wIE3DhaMxbl3McmnCEwRydMZok/view?usp=drive_link
+ 
 ## Fitur Prototype
 
 - Membuat **struk penjualan** yang berisi nomor transaksi, nama pelanggan, daftar barang, dan total belanja.
